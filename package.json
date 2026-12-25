@@ -1,0 +1,44 @@
+{
+  "name": "mcp-crypto-fee-calculator",
+  "version": "1.0.0",
+  "mcpName": "io.github.turnazeynep081/mcp-crypto-fee-calculator",
+  "description": "Estimate crypto transfer fees across supported networks.",
+  "keywords": [
+    "crypto",
+    "fees",
+    "gas",
+    "calculator",
+    "tron",
+    "ethereum",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Zeynep Turna",
+    "email": "turnazeynep081@users.noreply.github.com"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-crypto-fee-calculator": "index.mjs"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turnazeynep081/mcp-crypto-fee-calculator.git"
+  },
+  "homepage": "https://heleket-invoice-archive.net/?mode=admin"
+}
